@@ -22,7 +22,11 @@ window.updatePortfolioCopy = function(copy) {
   ar.github='GitHub';
   en.github='GitHub';
   ar.certList[0][0]='شهادة IBM الاحترافية في تطوير JavaScript المتكامل';
-  for(const version of [en,ar]) version.skillGroups[2][1].push('MongoDB');
+  for(const version of [en,ar]){
+    version.skillGroups[0][1]=version.skillGroups[0][1].filter(skill=>!['Python','C#'].includes(skill));
+    version.skillGroups[1][1]=version.skillGroups[1][1].filter(skill=>!['PHP','Bootstrap'].includes(skill));
+    version.skillGroups[2][1].push('MongoDB');
+  }
   Object.assign(ar.cases[0],{desc:'منصة تساعد المتدربين على تعلم المهارات العملية وتقييم أدائهم باستخدام الذكاء الاصطناعي والرؤية الحاسوبية.',role:'اشتغلت على تطوير الواجهات المتجاوبة ومنطق احتساب الدرجات، واستخدام MediaPipe لتحليل وضعيات الجسم والزوايا بشكل لحظي.',outcome:'ربطت المنصة بـ Gemini API وSupabase لحفظ بيانات المهارات المرجعية، ونشرت الواجهة على Netlify والـ FastAPI على Railway.'});
   Object.assign(ar.cases[1],{desc:'لعبة تعليمية تفاعلية من مشروع تخرجي، فيها قصص ومتجر وملف شخصي للاعب.',role:'صممت تجربة المستخدم والواجهات في Figma، وطورت ميزات قصتين والمتجر والملف الشخصي باستخدام Unity وC#، وربطت اللعبة بـ Firebase وFirestore.',outcome:'نفذت 16 اختبارًا آليًا في 6 مجالات بنسبة نجاح 100%. عرضنا اللعبة في معرض إنجاز وجربها أكثر من 65 زائر.'});
   Object.assign(ar.cases[2],{desc:'منصة ويب لتنظيم البرامج التدريبية، من إدارة الدورات والتسجيل إلى التقييمات والشهادات.',role:'طورت ثلاث لوحات تحكم للمسؤول والمدرب والمتدرب، بالإضافة إلى الواجهات المتجاوبة والوظائف الخلفية.',outcome:'اختبرت الوظائف الأساسية وعالجت الأخطاء قبل النشر، وتعاونت مع أصحاب المصلحة لفهم متطلباتهم.'});
