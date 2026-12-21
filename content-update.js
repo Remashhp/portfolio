@@ -17,6 +17,7 @@ window.updatePortfolioCopy = function(copy) {
   en.intro='Computer Science graduate and software engineer. I develop web applications with React, Node.js, Express.js, SQL and MongoDB. I help you turn your idea into a production-ready website, from requirements analysis and development through testing and deployment.';
   en.experience='Education';
   ar.experience='تعليمي';
+  ar.education='بكالوريوس علوم الحاسب الآلي';
   en.nav[2]='Education';
   ar.nav[2]='التعليم';
   ar.github='GitHub';

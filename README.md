@@ -13,4 +13,4 @@ Open `index.html` in a browser, or serve the directory with a local static web s
 - `style.css` and `profile.css` — responsive layout and visual identity
 - `images/` — project screenshots, profile image, and award photographs
 
-The site uses plain HTML, CSS, and JavaScript and is configured for GitHub Pages.
+The site uses plain HTML, CSS, and JavaScript and is configured for GitHub Pages. When updating a CSS or JavaScript file, increment the corresponding `v` query parameter on its reference in `index.html` so returning visitors fetch the latest version once the new HTML is published.
