@@ -12,6 +12,7 @@ window.updatePortfolioCopy = function(copy) {
     intro:'خريجة علوم الحاسب من جامعة أم القرى في مكة. أحب أشتغل على مشاريع تجمع بين البرمجة وتجربة المستخدم، وأحوّل الأفكار إلى تطبيقات سهلة الاستخدام وحلول تقنية عملية.',
     explore:'شوف أعمالي',contact:'تواصل معي',projects:'مشاريعي',projectsSub:'هنا أبرز المشاريع اللي اشتغلت عليها، ودوري في تطويرها والتقنيات اللي استخدمتها.',role:'دوري في المشروع',outcome:'وش حققنا',skills:'مهاراتي والأدوات اللي أستخدمها',skillsSub:'التقنيات والمهارات اللي اكتسبتها من الدراسة والتدريب والمشاريع.',experience:'خبراتي وتعليمي',experienceSub:'تجربتي في تطوير البرمجيات خلال الدراسة والتدريب التعاوني.',awards:'الجوائز والإنجازات',awardsSub:'إنجازات أفتخر فيها مع الفرق اللي اشتغلت معها.',connect:'خلّينا نتواصل!',connectText:'مهتمة بفرص العمل والتعاون في مجال هندسة البرمجيات، ومتحمسة أتعلم وأطوّر مهاراتي وأشارك في بناء مشاريع تقنية جديدة.',certificates:'الشهادات الاحترافية والدورات',top:'العودة للأعلى',
   });
+  ar.explore='تصفح أعمالي';
   ar.intro='خريجة علوم الحاسب ومهندسة برمجيات. أطور مواقع الويب باستخدام React وNode.js وExpress.js، وأتعامل مع قواعد بيانات SQL وMongoDB. أساعدك في تحويل فكرتك إلى موقع جاهز للإطلاق، من التحليل والتطوير إلى الاختبار والنشر.';
   en.intro='Computer Science graduate and software engineer. I develop web applications with React, Node.js, Express.js, SQL and MongoDB. I help you turn your idea into a production-ready website, from requirements analysis and development through testing and deployment.';
   en.experience='Education';
