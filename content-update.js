@@ -35,7 +35,7 @@ window.updatePortfolioCopy = function(copy) {
   ar.cases.splice(1,0,{name:'باوندليس | Boundless',type:'تجربة تعليمية رقمية · قيد التطوير',desc:'تجربة رقمية لتعلم المهارات الحركية والرياضية واللياقة البدنية خطوة بخطوة.',role:'أشتغل على الهوية البصرية وتصورات الواجهات والتوجه الحركي للتجربة.',outcome:'جهزت الهوية البصرية وتصورات أولية لواجهات استكشاف المهارات وتعلمها.',stack:['JavaScript','React.js','Node.js','Express.js','MongoDB'],theme:'',mock:'boundless'});
   for(const version of [en,ar]){
     version.cases[0].url='https://github.com/Remashhp/Mhara-Behavioural-Skills-Mentor';
-    version.cases[1].url='https://github.com/Remashhp/boundless';
+    version.cases[1].url='https://remashhp.github.io/boundless/';
   }
   en.cases[0].type='2026';
   ar.cases[0].type='2026';
@@ -116,7 +116,7 @@ window.enhancePortfolio=function(t,lang){
     caseCopy.querySelector('p.muted').textContent=t.projectDescriptions[project.mock];
     caseCopy.querySelector('.case-facts').outerHTML=`<h4 class="stack-heading">${t.stackLabel}</h4>`;
     if(card.querySelector('.project-no-image')) card.classList.add('case-text-only');
-    if(project.mock==='maharah'||project.mock==='boundless'){
+    if(project.mock==='maharah'){
       const link=card.querySelector('a.textlink');
       link.textContent=lang==='ar'?'مستودع GitHub':'GitHub repository';
     }
